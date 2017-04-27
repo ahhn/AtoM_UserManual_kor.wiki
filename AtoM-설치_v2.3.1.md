@@ -1,4 +1,4 @@
-MySQL
+# MySQL
 
 Let’s install MySQL using apt-get:
 ```
